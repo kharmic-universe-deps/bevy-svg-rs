@@ -14,7 +14,7 @@ fn main() {
             }),
             ..Default::default()
         }))
-        .add_plugins((common::CommonPlugin, bevy_svg::prelude::SvgPlugin))
+        .add_plugins((common::CommonPlugin, SvgPlugin))
         .add_systems(Startup, setup)
         .run();
 }
@@ -23,14 +23,14 @@ fn setup(mut commands: Commands, asset_server: Res<AssetServer>) {
     let svg = asset_server.load("neutron_star.svg");
     commands.spawn((
         Camera3d::default(),
-        Transform::from_xyz(100.0, 175.0, 0.0).looking_at(Vec3::new(0.0, 0.0, -600.0), Vec3::Y),
+        //Transform::from_xyz(100.0, 175.0, -500.0).looking_at(Vec3::new(0.0, 0.0, -600.0), Vec3::Y),
     ));
     commands.spawn((
         Svg3d(svg.clone()),
         Origin::Center,
         Transform {
-            translation: Vec3::new(0.0, 0.0, -600.0),
-            rotation: Quat::from_rotation_x(-std::f32::consts::PI * 3.0),
+            translation: Vec3::new(50.0, 0.0, -600.0),
+            rotation: Quat::from_rotation_x(std::f32::consts::PI / 3.0),
             ..Default::default()
         },
     ));
@@ -38,8 +38,8 @@ fn setup(mut commands: Commands, asset_server: Res<AssetServer>) {
         Svg3d(svg.clone()),
         Origin::Center,
         Transform {
-            translation: Vec3::new(0.0, 0.0, -700.0),
-            rotation: Quat::from_rotation_x(-std::f32::consts::PI * 3.0),
+            translation: Vec3::new(150.0, 0.0, -700.0),
+            rotation: Quat::from_rotation_x(-std::f32::consts::PI /3.0),
             ..Default::default()
         },
     ));
@@ -47,8 +47,8 @@ fn setup(mut commands: Commands, asset_server: Res<AssetServer>) {
         Svg3d(svg),
         Origin::Center,
         Transform {
-            translation: Vec3::new(0.0, 0.0, -800.0),
-            rotation: Quat::from_rotation_x(-std::f32::consts::PI * 3.0),
+            translation: Vec3::new(200.0, 0.0, -800.0),
+            rotation: Quat::from_rotation_x(-std::f32::consts::PI / 5.0),
             ..Default::default()
         },
     ));

@@ -21,20 +21,16 @@ default = ["2d", "3d"]
 3d = ["bevy/bevy_pbr"]
 
 [dependencies]
-bevy = { version = "0.16", default-features = false, features = ["bevy_asset", "bevy_core_pipeline", "bevy_log", "bevy_render"] }
+bevy = { git = "ssh://git@github.com/kharmic-universe-deps/bevy-rs.git", branch = "ku-0.1.0", default-features = false, features = ["bevy_asset", "bevy_core_pipeline", "bevy_log", "bevy_render"] }
 copyless = "0.1"
-
-lyon_geom = "1.0"
 lyon_tessellation = "1.0"
 lyon_path = "1.0"
 usvg = "0.45"
 svgtypes = "0.15"
-
-anyhow = "1.0"
 thiserror = "2.0"
 
 [dev-dependencies]
-bevy = { version = "0.16", default-features = true }
+bevy = { git = "ssh://git@github.com/kharmic-universe-deps/bevy-rs.git", branch = "ku-0.1.0", default-features = true }
 
 #### 2D examples ####
 [[example]]

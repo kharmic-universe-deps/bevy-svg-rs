@@ -16,7 +16,6 @@ mod plugin;
 pub const SVG_2D_SHADER_HANDLE: Handle<Shader> =
     weak_handle!("00000000-0000-0000-762a-bdb29826d266");
 
-pub use bundle::Svg2dBundle;
 pub use plugin::RenderPlugin;
 
 /// A component for 2D SVGs.

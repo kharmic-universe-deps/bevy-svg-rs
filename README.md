@@ -1,6 +1,6 @@
 # bevy_svg
 [![Crates.io](https://img.shields.io/crates/v/bevy_svg.svg)](https://crates.io/crates/bevy_svg)
-[![license](https://img.shields.io/badge/license-Apache-blue.svg)](./LICENSE)
+[license](https://img.shields.io/badge/license-Apache-blue.svg)
 
 For one of my personal projects i needed a way to load and display some simple SVG files/shapes in [`Bevy`],
 so i took inspiration from [`bevy_prototype_lyon`] and modified and extended it to...well...load and display
@@ -53,13 +53,17 @@ Copy this to your `Cargo.toml`
 ```toml
 # Stable
 bevy_svg = "0.16.0-rc1"
-
+```
+```toml
 # 2D and 3D are available on default, if you only want/need one, use the following
 bevy_svg = { version = "0.16.0-rc1", default-features = false, features = ["2d"] }
+```
 # or
+```toml
 bevy_svg = { version = "0.16.0-rc1", default-features = false, features = ["3d"] }
-
+```
 # Living on the edge (at your own risk 😅)
+```toml
 bevy_svg = { git = "https://github.com/Weasy666/bevy_svg", branch = "main" }
 ```
 

@@ -6,10 +6,10 @@
 //! Simply add the crate in your `Cargo.toml` and add the plugin to your app
 //!
 //! ```rust
+//! use bevy::prelude::*;
 //! fn main() {
-//!     App::new()
-//!         .add_plugin(bevy_svg::prelude::SvgPlugin)
-//!         .run();
+//!
+//! //App::new().add_plugin(bevy_svg::prelude::SvgPlugin).run();
 //! }
 //! ```
 
@@ -42,9 +42,9 @@ pub mod prelude {
     #[cfg(any(feature = "2d", feature = "3d"))]
     pub use crate::origin::Origin;
     #[cfg(feature = "2d")]
-    pub use crate::render::{Svg2d, Svg2dBundle};
+    pub use crate::render::{Svg2d};
     #[cfg(feature = "3d")]
-    pub use crate::render::{Svg3d, Svg3dBundle};
+    pub use crate::render::{Svg3d};
     pub use crate::svg::Svg;
     pub use lyon_tessellation::{
         FillOptions, FillRule, LineCap, LineJoin, Orientation, StrokeOptions,
